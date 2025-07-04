@@ -1,0 +1,1 @@
+Looking for insights and analysis of, market trends, customer behavior, economic shifts? In HathaSolutions we help you bringing a holistic perspective of the world to optimize business processes. 
