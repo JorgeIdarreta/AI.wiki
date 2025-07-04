@@ -1,0 +1,1 @@
+My name is Jorge Idarreta, from Spain, I moved to the US to gain knowledge of the new business tools and technologies offered to empower my journey and help businesses in their quest for success to make a difference in the world.
